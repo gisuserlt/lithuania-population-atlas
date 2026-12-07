@@ -260,8 +260,12 @@
           "width": "fit-content",
           "max-width": "100%",
           "flex": "0 0 auto",
-          "justify-self": "end",
-          "margin-left": "auto"
+          "justify-self": "start",
+          "margin-left": "0px",
+          "order": "4",
+          "padding": "0px",
+          "margin": "0px",
+          "align-self": "center"
         }
       },
       {
@@ -269,7 +273,10 @@
         "selector": "#app-mount-change-navigation",
         "declarations": {
           "width": "fit-content",
-          "max-width": "100%"
+          "max-width": "100%",
+          "order": "4",
+          "padding": "0px",
+          "margin": "0px"
         }
       },
       {
@@ -277,7 +284,80 @@
         "selector": "#population-workspace",
         "declarations": {
           "width": "max-content",
-          "max-width": "100%"
+          "max-width": "100%",
+          "border-radius": "8px",
+          "overflow": "hidden"
+        }
+      },
+      {
+        "id": "style-03227ba7e0",
+        "selector": "[data-block-id=\"atlas-controls\"]",
+        "declarations": {
+          "width": "fit-content",
+          "flex": "0 0 auto",
+          "display": "contents"
+        }
+      },
+      {
+        "id": "style-e650c8da3d",
+        "selector": "#app-region-header > div",
+        "declarations": {
+          "display": "flex",
+          "flex-wrap": "wrap",
+          "align-items": "center",
+          "justify-content": "flex-start",
+          "gap": "9px"
+        }
+      },
+      {
+        "id": "style-21e41a40f3",
+        "selector": "#app-mount-atlas-controls",
+        "declarations": {
+          "display": "contents"
+        }
+      },
+      {
+        "id": "style-6caed37969",
+        "selector": "#app-mount-atlas-controls > .atlas, #app-mount-atlas-controls > .atlas > .toolbar",
+        "declarations": {
+          "display": "contents"
+        }
+      },
+      {
+        "id": "style-28971071d3",
+        "selector": "#atlas-scope",
+        "declarations": {
+          "order": "1",
+          "width": "160px"
+        }
+      },
+      {
+        "id": "style-7aeff93a1d",
+        "selector": "#atlas-redraw",
+        "declarations": {
+          "order": "2"
+        }
+      },
+      {
+        "id": "style-81960778dc",
+        "selector": "#atlas-reset",
+        "declarations": {
+          "order": "3"
+        }
+      },
+      {
+        "id": "style-eb010cd9bd",
+        "selector": "#atlas-status",
+        "declarations": {
+          "order": "5",
+          "flex-basis": "100%"
+        }
+      },
+      {
+        "id": "style-a7f6a0f5ab",
+        "selector": "#app-region-header > .app-region-body > article",
+        "declarations": {
+          "display": "contents"
         }
       }
     ],

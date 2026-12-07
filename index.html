@@ -130,16 +130,60 @@ main:has(> #app-view) {
   width: fit-content !important;
   max-width: 100% !important;
   flex: 0 0 auto !important;
-  justify-self: end !important;
-  margin-left: auto !important;
+  justify-self: start !important;
+  margin-left: 0px !important;
+  order: 4 !important;
+  padding: 0px !important;
+  margin: 0px !important;
+  align-self: center !important;
 }
 #app-mount-change-navigation {
   width: fit-content !important;
   max-width: 100% !important;
+  order: 4 !important;
+  padding: 0px !important;
+  margin: 0px !important;
 }
 #population-workspace {
   width: max-content !important;
   max-width: 100% !important;
+  border-radius: 8px !important;
+  overflow: hidden !important;
+}
+[data-block-id="atlas-controls"] {
+  width: fit-content !important;
+  flex: 0 0 auto !important;
+  display: contents !important;
+}
+#app-region-header > div {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 9px !important;
+}
+#app-mount-atlas-controls {
+  display: contents !important;
+}
+#app-mount-atlas-controls > .atlas, #app-mount-atlas-controls > .atlas > .toolbar {
+  display: contents !important;
+}
+#atlas-scope {
+  order: 1 !important;
+  width: 160px !important;
+}
+#atlas-redraw {
+  order: 2 !important;
+}
+#atlas-reset {
+  order: 3 !important;
+}
+#atlas-status {
+  order: 5 !important;
+  flex-basis: 100% !important;
+}
+#app-region-header > .app-region-body > article {
+  display: contents !important;
 }
     </style>
   </head>

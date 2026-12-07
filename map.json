@@ -4,18 +4,52 @@
       "id": "1a24fc7a4d4-layer-2",
       "title": "Declared residents · 1 km grid",
       "url": "https://services-eu1.arcgis.com/rHAjZpbf6qHK8UCL/arcgis/rest/services/deklaruoti_gyventojai/FeatureServer/0",
+      "visibility": false,
       "layerType": "ArcGISFeatureLayer",
       "popupInfo": {
         "popupElements": [
           {
+            "type": "text",
+            "text": "<div style=\"background-color:#ead4d6;color:#262426;padding:10px;border-radius:8px;\"><b>DEMOGRAPHIC PROFILE / 2026</b><br>Grid: {grid_id}<br>1 × 1 km · Declared place of residence</div>"
+          },
+          {
             "type": "fields",
             "fieldInfos": [
               {
-                "fieldName": "grid_id",
+                "fieldName": "expression/men",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 1
+                },
                 "isEditable": true,
-                "label": "Grid ID",
+                "label": "Men · used in summaries",
                 "visible": true
               },
+              {
+                "fieldName": "expression/women",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 1
+                },
+                "isEditable": true,
+                "label": "Women · used in summaries",
+                "visible": true
+              },
+              {
+                "fieldName": "expression/estimate",
+                "isEditable": true,
+                "label": "Calculation method",
+                "visible": true
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "<div style=\"color:#942635;border-bottom:1px solid #d7cfd0;padding:8px 0 4px;\"><b>Population</b></div>"
+          },
+          {
+            "type": "fields",
+            "fieldInfos": [
               {
                 "fieldFormat": {
                   "type": "number",
@@ -43,7 +77,7 @@
                   "places": 0
                 },
                 "isEditable": true,
-                "label": "Men",
+                "label": "Men · published",
                 "visible": true
               },
               {
@@ -58,9 +92,18 @@
                   "places": 0
                 },
                 "isEditable": true,
-                "label": "Women",
+                "label": "Women · published",
                 "visible": true
-              },
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "<div style=\"color:#942635;border-bottom:1px solid #d7cfd0;padding:8px 0 4px;\"><b>Age groups</b></div>"
+          },
+          {
+            "type": "fields",
+            "fieldInfos": [
               {
                 "fieldFormat": {
                   "type": "number",
@@ -120,7 +163,16 @@
                 "isEditable": true,
                 "label": "Age 65+",
                 "visible": true
-              },
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "<div style=\"color:#942635;border-bottom:1px solid #d7cfd0;padding:8px 0 4px;\"><b>Citizenship</b></div>"
+          },
+          {
+            "type": "fields",
+            "fieldInfos": [
               {
                 "fieldFormat": {
                   "type": "number",
@@ -133,7 +185,7 @@
                   "places": 0
                 },
                 "isEditable": true,
-                "label": "Lithuanian citizenship",
+                "label": "Lithuania",
                 "visible": true
               },
               {
@@ -148,7 +200,7 @@
                   "places": 0
                 },
                 "isEditable": true,
-                "label": "Other EU citizenship",
+                "label": "Other EU countries",
                 "visible": true
               },
               {
@@ -163,7 +215,7 @@
                   "places": 0
                 },
                 "isEditable": true,
-                "label": "Ukraine / Belarus / Russia",
+                "label": "Ukraine, Belarus & Russia",
                 "visible": true
               },
               {
@@ -193,9 +245,18 @@
                   "places": 0
                 },
                 "isEditable": true,
-                "label": "Unknown citizenship",
+                "label": "Unknown / undetermined",
                 "visible": true
-              },
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "<div style=\"color:#942635;border-bottom:1px solid #d7cfd0;padding:8px 0 4px;\"><b>Education · age 15+</b></div>"
+          },
+          {
+            "type": "fields",
+            "fieldInfos": [
               {
                 "fieldFormat": {
                   "type": "number",
@@ -208,7 +269,7 @@
                   "places": 0
                 },
                 "isEditable": true,
-                "label": "Below secondary (15+)",
+                "label": "Below secondary",
                 "visible": true
               },
               {
@@ -223,7 +284,7 @@
                   "places": 0
                 },
                 "isEditable": true,
-                "label": "Secondary (15+)",
+                "label": "Secondary",
                 "visible": true
               },
               {
@@ -238,7 +299,7 @@
                   "places": 0
                 },
                 "isEditable": true,
-                "label": "Higher education (15+)",
+                "label": "Higher education",
                 "visible": true
               },
               {
@@ -253,17 +314,34 @@
                   "places": 0
                 },
                 "isEditable": true,
-                "label": "Unknown education (15+)",
+                "label": "Unknown / undetermined",
                 "visible": true
               }
             ]
           },
           {
             "type": "text",
-            "text": "Missing demographic values are not zero. Registered residence may differ from actual residence."
+            "text": "<p style=\"color:#696366;font-size:12px;\">Values describe the whole grid. Map-view and drawn-area summaries are weighted by overlap area. Missing published values are not zero. Registered residence may differ from actual residence.</p>"
           }
         ],
-        "description": "Missing demographic values are not zero. Registered residence may differ from actual residence.",
+        "description": "<div style=\"background-color:#ead4d6;color:#262426;padding:10px;border-radius:8px;\"><b>DEMOGRAPHIC PROFILE / 2026</b><br>Grid: {grid_id}<br>1 × 1 km · Declared place of residence</div>",
+        "expressionInfos": [
+          {
+            "name": "men",
+            "title": "Men used in summaries",
+            "expression": "IIf(IsEmpty($feature.vyrai) && IsEmpty($feature.moterys), $feature.gyv_sk / 2, $feature.vyrai)"
+          },
+          {
+            "name": "women",
+            "title": "Women used in summaries",
+            "expression": "IIf(IsEmpty($feature.vyrai) && IsEmpty($feature.moterys), $feature.gyv_sk / 2, $feature.moterys)"
+          },
+          {
+            "name": "estimate",
+            "title": "Calculation method",
+            "expression": "IIf(IsEmpty($feature.vyrai) && IsEmpty($feature.moterys), \"Estimated: each sex = declared residents / 2\", \"Published sex counts\")"
+          }
+        ],
         "title": "Grid {grid_id}"
       },
       "layerDefinition": {
@@ -431,6 +509,20 @@
           }
         }
       }
+    },
+    {
+      "id": "1a25010a0d4-layer-36",
+      "title": "Population 2011 · census grid",
+      "url": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/Hosted/GRID1000/FeatureServer/0",
+      "visibility": false,
+      "layerType": "ArcGISFeatureLayer"
+    },
+    {
+      "id": "1a25010a517-layer-37",
+      "title": "Population 2021 · census grid",
+      "url": "https://services-eu1.arcgis.com/rHAjZpbf6qHK8UCL/arcgis/rest/services/Gyventojų_surašymas_2021/FeatureServer/1",
+      "visibility": false,
+      "layerType": "ArcGISFeatureLayer"
     }
   ],
   "baseMap": {

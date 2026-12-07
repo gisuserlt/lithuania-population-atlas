@@ -156,6 +156,10 @@
           {
             "type": "customMount",
             "id": "atlas-controls"
+          },
+          {
+            "type": "customMount",
+            "id": "change-navigation"
           }
         ]
       },
@@ -165,6 +169,10 @@
         "title": "Population overview",
         "collapsed": false,
         "blocks": [
+          {
+            "type": "customMount",
+            "id": "change-summary"
+          },
           {
             "type": "customMount",
             "id": "population-summary"
@@ -189,6 +197,10 @@
         "title": "Demographic profile",
         "collapsed": false,
         "blocks": [
+          {
+            "type": "customMount",
+            "id": "change-charts"
+          },
           {
             "type": "customMount",
             "id": "age-pyramid"
@@ -232,14 +244,22 @@
           "background-image": "radial-gradient(var(--app-border-subtle) 0.7px, transparent 0.7px)",
           "background-size": "9px 9px"
         }
+      },
+      {
+        "id": "style-8d1f424f80",
+        "selector": "main:has(> #app-view)",
+        "declarations": {
+          "padding": "9px",
+          "gap": "9px"
+        }
       }
     ],
     "behaviors": [
       {
         "id": "population-atlas",
         "label": "Population profiles and linked demographic charts",
-        "bundlePath": "./runtime/behaviors/population-atlas-252d8774baa8f24f.js",
-        "sourceSha256": "252d8774baa8f24fed40391ac95450f81584550b11528d0870708c8e598a29c5",
+        "bundlePath": "./runtime/behaviors/population-atlas-1193e16398b5ac7c.js",
+        "sourceSha256": "1193e16398b5ac7cee42f760638b62b6b48f86856c1b96b7de3d6ba20ce8605a",
         "modulePaths": [
           "esri/Graphic",
           "esri/core/reactiveUtils",
@@ -264,7 +284,51 @@
         ],
         "ownedLayerIds": [],
         "interactions": [],
-        "installedAt": "2026-12-07T10:12:49.150Z"
+        "installedAt": "2026-12-07T11:15:54.045Z"
+      },
+      {
+        "id": "population-change",
+        "label": "Population change workspace",
+        "bundlePath": "./runtime/behaviors/population-change-dff726429e3c7e93.js",
+        "sourceSha256": "dff726429e3c7e9318867688f1813602ef6d5b21205071d14e69743e75aa7527",
+        "modulePaths": [
+          "esri/core/reactiveUtils",
+          "esri/geometry/Polygon",
+          "esri/geometry/operators/areaOperator",
+          "esri/geometry/operators/intersectionOperator",
+          "esri/geometry/operators/projectOperator"
+        ],
+        "config": {
+          "current": "1a24fc7a4d4-layer-2",
+          "historical": {
+            "2011": {
+              "id": "1a25010a0d4-layer-36",
+              "grid": "grid_id",
+              "fields": [
+                "gyv_sk",
+                "vyru_sk",
+                "moteru_sk"
+              ]
+            },
+            "2021": {
+              "id": "1a25010a517-layer-37",
+              "grid": "GRID_ID",
+              "fields": [
+                "POP",
+                "MALE",
+                "FEMALE"
+              ]
+            }
+          }
+        },
+        "mounts": [
+          "change-navigation",
+          "change-summary",
+          "change-charts"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-07T13:47:58.718Z"
       }
     ]
   },

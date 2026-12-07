@@ -124,10 +124,10 @@
           "titleWeight": 700
         },
         "spacing": {
-          "gap": 10,
-          "padding": 14
+          "gap": 9,
+          "padding": 10
         },
-        "radius": 18,
+        "radius": 8,
         "chart": {
           "light": [
             "#942635",
@@ -170,19 +170,8 @@
             "id": "population-summary"
           },
           {
-            "type": "chart",
-            "id": "top-five-density",
-            "title": "Top 5 grids · residents/km²",
-            "source": {
-              "layerId": "1a24fc7a4d4-layer-2",
-              "scope": "layer"
-            },
-            "groupBy": "grid_id",
-            "statistic": "sum",
-            "field": "gyv_sk",
-            "shape": "bar",
-            "limit": 5,
-            "autoPoll": false
+            "type": "customMount",
+            "id": "top-five-density"
           },
           {
             "type": "customMount",
@@ -233,7 +222,7 @@
         "selector": "#app-region-left",
         "declarations": {
           "background": "linear-gradient(155deg, var(--app-surface-raised), var(--app-surface))",
-          "border-radius": "24px"
+          "border-radius": "8px"
         }
       },
       {
@@ -249,8 +238,8 @@
       {
         "id": "population-atlas",
         "label": "Population profiles and linked demographic charts",
-        "bundlePath": "./runtime/behaviors/population-atlas-ebcb7ac02fec10ba.js",
-        "sourceSha256": "ebcb7ac02fec10ba9387f0a5c5bd68ffd28fed6ff99ec933e7527757773b8cae",
+        "bundlePath": "./runtime/behaviors/population-atlas-252d8774baa8f24f.js",
+        "sourceSha256": "252d8774baa8f24fed40391ac95450f81584550b11528d0870708c8e598a29c5",
         "modulePaths": [
           "esri/Graphic",
           "esri/core/reactiveUtils",
@@ -270,11 +259,12 @@
           "gender-chart",
           "citizenship-chart",
           "age-pyramid",
-          "education-chart"
+          "education-chart",
+          "top-five-density"
         ],
         "ownedLayerIds": [],
         "interactions": [],
-        "installedAt": "2026-12-07T09:48:35.626Z"
+        "installedAt": "2026-12-07T10:12:49.150Z"
       }
     ]
   },

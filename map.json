@@ -1,0 +1,482 @@
+{
+  "operationalLayers": [
+    {
+      "id": "1a24fc7a4d4-layer-2",
+      "title": "Declared residents · 1 km grid",
+      "url": "https://services-eu1.arcgis.com/rHAjZpbf6qHK8UCL/arcgis/rest/services/deklaruoti_gyventojai/FeatureServer/0",
+      "layerType": "ArcGISFeatureLayer",
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields",
+            "fieldInfos": [
+              {
+                "fieldName": "grid_id",
+                "isEditable": true,
+                "label": "Grid ID",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 0,
+                  "useGrouping": "always"
+                },
+                "fieldName": "gyv_sk",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "Declared residents",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 0,
+                  "useGrouping": "always"
+                },
+                "fieldName": "vyrai",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "Men",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 0,
+                  "useGrouping": "always"
+                },
+                "fieldName": "moterys",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "Women",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 0,
+                  "useGrouping": "always"
+                },
+                "fieldName": "iki_15_metu",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "Under 15",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 0,
+                  "useGrouping": "always"
+                },
+                "fieldName": "nuo_15_iki_29",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "Age 15–29",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 0,
+                  "useGrouping": "always"
+                },
+                "fieldName": "nuo_30_iki_64",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "Age 30–64",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 0,
+                  "useGrouping": "always"
+                },
+                "fieldName": "nuo_65_ir_daugiau",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "Age 65+",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 0,
+                  "useGrouping": "always"
+                },
+                "fieldName": "ltu",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "Lithuanian citizenship",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 0,
+                  "useGrouping": "always"
+                },
+                "fieldName": "es",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "Other EU citizenship",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 0,
+                  "useGrouping": "always"
+                },
+                "fieldName": "ukr_blr_rus",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "Ukraine / Belarus / Russia",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 0,
+                  "useGrouping": "always"
+                },
+                "fieldName": "kitos_pilietybes",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "Other citizenship",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 0,
+                  "useGrouping": "always"
+                },
+                "fieldName": "pilietybe_nenustatyta_nezinoma",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "Unknown citizenship",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 0,
+                  "useGrouping": "always"
+                },
+                "fieldName": "zemesnis_nei_vidurinis",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "Below secondary (15+)",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 0,
+                  "useGrouping": "always"
+                },
+                "fieldName": "vidurinis",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "Secondary (15+)",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 0,
+                  "useGrouping": "always"
+                },
+                "fieldName": "aukstasis",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "Higher education (15+)",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 0,
+                  "useGrouping": "always"
+                },
+                "fieldName": "issilavinimas_nenustatytas_nezinomas",
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                },
+                "isEditable": true,
+                "label": "Unknown education (15+)",
+                "visible": true
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Missing demographic values are not zero. Registered residence may differ from actual residence."
+          }
+        ],
+        "description": "Missing demographic values are not zero. Registered residence may differ from actual residence.",
+        "title": "Grid {grid_id}"
+      },
+      "layerDefinition": {
+        "drawingInfo": {
+          "renderer": {
+            "authoringInfo": {
+              "classificationMethod": "esriClassifyNaturalBreaks",
+              "type": "classedColor"
+            },
+            "type": "classBreaks",
+            "classBreakInfos": [
+              {
+                "label": "1 – 519",
+                "classMaxValue": 519,
+                "symbol": {
+                  "type": "esriSFS",
+                  "color": [
+                    228,
+                    218,
+                    221,
+                    255
+                  ],
+                  "outline": {
+                    "type": "esriSLS",
+                    "color": [
+                      100,
+                      70,
+                      75,
+                      51
+                    ],
+                    "width": 0.15,
+                    "style": "esriSLSSolid"
+                  },
+                  "style": "esriSFSSolid"
+                }
+              },
+              {
+                "label": "> 519 – 2,082",
+                "classMaxValue": 2082,
+                "symbol": {
+                  "type": "esriSFS",
+                  "color": [
+                    212,
+                    176,
+                    183,
+                    255
+                  ],
+                  "outline": {
+                    "type": "esriSLS",
+                    "color": [
+                      100,
+                      70,
+                      75,
+                      51
+                    ],
+                    "width": 0.15,
+                    "style": "esriSLSSolid"
+                  },
+                  "style": "esriSFSSolid"
+                }
+              },
+              {
+                "label": "> 2,082 – 4,990",
+                "classMaxValue": 4990,
+                "symbol": {
+                  "type": "esriSFS",
+                  "color": [
+                    189,
+                    120,
+                    132,
+                    255
+                  ],
+                  "outline": {
+                    "type": "esriSLS",
+                    "color": [
+                      100,
+                      70,
+                      75,
+                      51
+                    ],
+                    "width": 0.15,
+                    "style": "esriSLSSolid"
+                  },
+                  "style": "esriSFSSolid"
+                }
+              },
+              {
+                "label": "> 4,990 – 9,565",
+                "classMaxValue": 9565,
+                "symbol": {
+                  "type": "esriSFS",
+                  "color": [
+                    163,
+                    70,
+                    88,
+                    255
+                  ],
+                  "outline": {
+                    "type": "esriSLS",
+                    "color": [
+                      100,
+                      70,
+                      75,
+                      51
+                    ],
+                    "width": 0.15,
+                    "style": "esriSLSSolid"
+                  },
+                  "style": "esriSFSSolid"
+                }
+              },
+              {
+                "label": "> 9,565 – 21,709",
+                "classMaxValue": 21709,
+                "symbol": {
+                  "type": "esriSFS",
+                  "color": [
+                    125,
+                    23,
+                    45,
+                    255
+                  ],
+                  "outline": {
+                    "type": "esriSLS",
+                    "color": [
+                      100,
+                      70,
+                      75,
+                      51
+                    ],
+                    "width": 0.15,
+                    "style": "esriSLSSolid"
+                  },
+                  "style": "esriSFSSolid"
+                }
+              }
+            ],
+            "defaultLabel": "Other",
+            "defaultSymbol": {
+              "type": "esriSFS",
+              "color": [
+                170,
+                170,
+                170,
+                255
+              ],
+              "outline": {
+                "type": "esriSLS",
+                "color": [
+                  153,
+                  153,
+                  153,
+                  64
+                ],
+                "width": 0.375,
+                "style": "esriSLSSolid"
+              },
+              "style": "esriSFSSolid"
+            },
+            "field": "gyv_sk",
+            "legendOptions": {
+              "title": "Residents per 1 km² cell"
+            },
+            "minValue": 1
+          }
+        }
+      }
+    }
+  ],
+  "baseMap": {
+    "baseMapLayers": [
+      {
+        "id": "gray-base-layer",
+        "opacity": 1,
+        "title": "Light Gray Base",
+        "visibility": true,
+        "layerType": "VectorTileLayer",
+        "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/291da5eab3a0412593b66d384379f89f/resources/styles/root.json"
+      },
+      {
+        "id": "gray-reference-layer",
+        "opacity": 1,
+        "title": "Light Gray Reference",
+        "visibility": true,
+        "layerType": "VectorTileLayer",
+        "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/1768e8369a214dfab4e2167d5c5f2454/resources/styles/root.json",
+        "isReference": true
+      }
+    ],
+    "title": "Light Gray Canvas"
+  },
+  "authoringApp": "ArcGIS API for JavaScript",
+  "authoringAppVersion": "5.1",
+  "spatialReference": {
+    "latestWkid": 3857,
+    "wkid": 102100
+  },
+  "timeZone": "system",
+  "version": "2.37",
+  "initialState": {
+    "viewpoint": {
+      "targetGeometry": {
+        "spatialReference": {
+          "latestWkid": 3857,
+          "wkid": 102100
+        },
+        "xmin": 2153318.240204612,
+        "ymin": 6717400.405244485,
+        "xmax": 3168401.9758314826,
+        "ymax": 8074922.027588854
+      },
+      "scale": 9244648.868618,
+      "rotation": 0
+    }
+  }
+}

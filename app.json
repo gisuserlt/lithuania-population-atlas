@@ -225,6 +225,13 @@
         "type": "legend",
         "slot": "bottom-left",
         "config": {}
+      },
+      {
+        "id": "layer-controls",
+        "type": "layerList",
+        "slot": "top-right",
+        "title": "Layers",
+        "config": {}
       }
     ],
     "interactions": [],
@@ -461,6 +468,20 @@
         "ownedLayerIds": [],
         "interactions": [],
         "installedAt": "2026-12-07T14:33:25.095Z"
+      },
+      {
+        "id": "layer-transparency-controls",
+        "label": "Layer visibility and transparency controls",
+        "bundlePath": "./runtime/behaviors/layer-transparency-controls-c6530abb3c4fefc1.js",
+        "sourceSha256": "c6530abb3c4fefc1f645877b4a65d67a83a7c37ba2210dfcb4f0b97023330893",
+        "modulePaths": [
+          "esri/core/reactiveUtils"
+        ],
+        "config": {},
+        "mounts": [],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-07T17:18:23.869Z"
       }
     ]
   },

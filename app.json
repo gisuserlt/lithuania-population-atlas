@@ -252,45 +252,41 @@
           "padding": "9px",
           "gap": "9px"
         }
+      },
+      {
+        "id": "style-4fb297b619",
+        "selector": "[data-block-id=\"change-navigation\"]",
+        "declarations": {
+          "width": "fit-content",
+          "max-width": "100%",
+          "flex": "0 0 auto",
+          "justify-self": "end",
+          "margin-left": "auto"
+        }
+      },
+      {
+        "id": "style-4fc4fce940",
+        "selector": "#app-mount-change-navigation",
+        "declarations": {
+          "width": "fit-content",
+          "max-width": "100%"
+        }
+      },
+      {
+        "id": "style-9605dfd29f",
+        "selector": "#population-workspace",
+        "declarations": {
+          "width": "max-content",
+          "max-width": "100%"
+        }
       }
     ],
     "behaviors": [
       {
-        "id": "population-atlas",
-        "label": "Population profiles and linked demographic charts",
-        "bundlePath": "./runtime/behaviors/population-atlas-1193e16398b5ac7c.js",
-        "sourceSha256": "1193e16398b5ac7cee42f760638b62b6b48f86856c1b96b7de3d6ba20ce8605a",
-        "modulePaths": [
-          "esri/Graphic",
-          "esri/core/reactiveUtils",
-          "esri/geometry/Polygon",
-          "esri/geometry/operators/areaOperator",
-          "esri/geometry/operators/intersectionOperator",
-          "esri/geometry/operators/projectOperator",
-          "esri/layers/GraphicsLayer",
-          "esri/widgets/Sketch/SketchViewModel"
-        ],
-        "config": {
-          "layerId": "1a24fc7a4d4-layer-2"
-        },
-        "mounts": [
-          "atlas-controls",
-          "population-summary",
-          "gender-chart",
-          "citizenship-chart",
-          "age-pyramid",
-          "education-chart",
-          "top-five-density"
-        ],
-        "ownedLayerIds": [],
-        "interactions": [],
-        "installedAt": "2026-12-07T11:15:54.045Z"
-      },
-      {
         "id": "population-change",
         "label": "Population change workspace",
-        "bundlePath": "./runtime/behaviors/population-change-dff726429e3c7e93.js",
-        "sourceSha256": "dff726429e3c7e9318867688f1813602ef6d5b21205071d14e69743e75aa7527",
+        "bundlePath": "./runtime/behaviors/population-change-9a256d5fcb03132d.js",
+        "sourceSha256": "9a256d5fcb03132da434c91eb6abca8390fffede1621c7bc4e767292e4fc02ae",
         "modulePaths": [
           "esri/core/reactiveUtils",
           "esri/geometry/Polygon",
@@ -328,7 +324,38 @@
         ],
         "ownedLayerIds": [],
         "interactions": [],
-        "installedAt": "2026-12-07T13:47:58.718Z"
+        "installedAt": "2026-12-07T14:28:21.666Z"
+      },
+      {
+        "id": "population-atlas",
+        "label": "Population profiles and linked demographic charts",
+        "bundlePath": "./runtime/behaviors/population-atlas-b5475ac6cf219da4.js",
+        "sourceSha256": "b5475ac6cf219da44c46cceefb57278548b8291da6c1ad690e82ebb05baec5ab",
+        "modulePaths": [
+          "esri/Graphic",
+          "esri/core/reactiveUtils",
+          "esri/geometry/Polygon",
+          "esri/geometry/operators/areaOperator",
+          "esri/geometry/operators/intersectionOperator",
+          "esri/geometry/operators/projectOperator",
+          "esri/layers/GraphicsLayer",
+          "esri/widgets/Sketch/SketchViewModel"
+        ],
+        "config": {
+          "layerId": "1a24fc7a4d4-layer-2"
+        },
+        "mounts": [
+          "atlas-controls",
+          "population-summary",
+          "gender-chart",
+          "citizenship-chart",
+          "age-pyramid",
+          "education-chart",
+          "top-five-density"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-07T14:33:25.095Z"
       }
     ]
   },

@@ -4,7 +4,7 @@
       "id": "1a24fc7a4d4-layer-2",
       "title": "Declared residents · 1 km grid",
       "url": "https://services-eu1.arcgis.com/rHAjZpbf6qHK8UCL/arcgis/rest/services/deklaruoti_gyventojai/FeatureServer/0",
-      "visibility": false,
+      "visibility": true,
       "layerType": "ArcGISFeatureLayer",
       "popupInfo": {
         "popupElements": [

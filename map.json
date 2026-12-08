@@ -1,8 +1,7 @@
 {
   "operationalLayers": [
     {
-      "id": "1a24fc7a4d4-layer-2",
-      "opacity": 1,
+      "id": "1a254b2a681-layer-6",
       "title": "Declared residents · 1 km grid",
       "url": "https://services-eu1.arcgis.com/rHAjZpbf6qHK8UCL/arcgis/rest/services/deklaruoti_gyventojai/FeatureServer/0",
       "visibility": true,
@@ -348,10 +347,6 @@
       "layerDefinition": {
         "drawingInfo": {
           "renderer": {
-            "authoringInfo": {
-              "classificationMethod": "esriClassifyNaturalBreaks",
-              "type": "classedColor"
-            },
             "type": "classBreaks",
             "classBreakInfos": [
               {
@@ -368,12 +363,12 @@
                   "outline": {
                     "type": "esriSLS",
                     "color": [
-                      100,
-                      70,
-                      75,
-                      51
+                      128,
+                      128,
+                      128,
+                      255
                     ],
-                    "width": 0.15,
+                    "width": 0.25,
                     "style": "esriSLSSolid"
                   },
                   "style": "esriSFSSolid"
@@ -393,12 +388,12 @@
                   "outline": {
                     "type": "esriSLS",
                     "color": [
-                      100,
-                      70,
-                      75,
-                      51
+                      128,
+                      128,
+                      128,
+                      255
                     ],
-                    "width": 0.15,
+                    "width": 0.25,
                     "style": "esriSLSSolid"
                   },
                   "style": "esriSFSSolid"
@@ -418,12 +413,12 @@
                   "outline": {
                     "type": "esriSLS",
                     "color": [
-                      100,
-                      70,
-                      75,
-                      51
+                      128,
+                      128,
+                      128,
+                      255
                     ],
-                    "width": 0.15,
+                    "width": 0.25,
                     "style": "esriSLSSolid"
                   },
                   "style": "esriSFSSolid"
@@ -443,12 +438,12 @@
                   "outline": {
                     "type": "esriSLS",
                     "color": [
-                      100,
-                      70,
-                      75,
-                      51
+                      128,
+                      128,
+                      128,
+                      255
                     ],
-                    "width": 0.15,
+                    "width": 0.25,
                     "style": "esriSLSSolid"
                   },
                   "style": "esriSFSSolid"
@@ -468,12 +463,12 @@
                   "outline": {
                     "type": "esriSLS",
                     "color": [
-                      100,
-                      70,
-                      75,
-                      51
+                      128,
+                      128,
+                      128,
+                      255
                     ],
-                    "width": 0.15,
+                    "width": 0.25,
                     "style": "esriSLSSolid"
                   },
                   "style": "esriSFSSolid"
@@ -492,12 +487,12 @@
               "outline": {
                 "type": "esriSLS",
                 "color": [
-                  153,
-                  153,
-                  153,
-                  64
+                  128,
+                  128,
+                  128,
+                  255
                 ],
-                "width": 0.375,
+                "width": 0.25,
                 "style": "esriSLSSolid"
               },
               "style": "esriSFSSolid"
@@ -512,18 +507,74 @@
       }
     },
     {
-      "id": "1a25010a0d4-layer-36",
+      "id": "1a254b2bcca-layer-7",
       "title": "Population 2011 · census grid",
       "url": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/Hosted/GRID1000/FeatureServer/0",
       "visibility": false,
-      "layerType": "ArcGISFeatureLayer"
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "esriSFS",
+              "color": [
+                250,
+                217,
+                202,
+                255
+              ],
+              "outline": {
+                "type": "esriSLS",
+                "color": [
+                  128,
+                  128,
+                  128,
+                  255
+                ],
+                "width": 0.25,
+                "style": "esriSLSSolid"
+              },
+              "style": "esriSFSSolid"
+            }
+          }
+        }
+      }
     },
     {
-      "id": "1a25010a517-layer-37",
+      "id": "1a254b2a670-layer-5",
       "title": "Population 2021 · census grid",
       "url": "https://services-eu1.arcgis.com/rHAjZpbf6qHK8UCL/arcgis/rest/services/Gyventojų_surašymas_2021/FeatureServer/1",
       "visibility": false,
-      "layerType": "ArcGISFeatureLayer"
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "esriSFS",
+              "color": [
+                201,
+                241,
+                252,
+                255
+              ],
+              "outline": {
+                "type": "esriSLS",
+                "color": [
+                  128,
+                  128,
+                  128,
+                  255
+                ],
+                "width": 0.25,
+                "style": "esriSLSSolid"
+              },
+              "style": "esriSFSSolid"
+            }
+          }
+        }
+      }
     }
   ],
   "baseMap": {
@@ -552,7 +603,17 @@
   "authoringAppVersion": "5.1",
   "spatialReference": {
     "latestWkid": 3857,
-    "wkid": 102100
+    "wkid": 102100,
+    "falseM": -100000,
+    "falseX": -20037700,
+    "falseY": -30241100,
+    "falseZ": -100000,
+    "mTolerance": 0.001,
+    "mUnits": 10000,
+    "xyTolerance": 0.001,
+    "xyUnits": 10000,
+    "zTolerance": 0.001,
+    "zUnits": 10000
   },
   "timeZone": "system",
   "version": "2.37",
@@ -561,12 +622,22 @@
       "targetGeometry": {
         "spatialReference": {
           "latestWkid": 3857,
-          "wkid": 102100
+          "wkid": 102100,
+          "falseM": -100000,
+          "falseX": -20037700,
+          "falseY": -30241100,
+          "falseZ": -100000,
+          "mTolerance": 0.001,
+          "mUnits": 10000,
+          "xyTolerance": 0.001,
+          "xyUnits": 10000,
+          "zTolerance": 0.001,
+          "zUnits": 10000
         },
         "xmin": 2399751.2193959546,
-        "ymin": 7004192.13537039,
+        "ymin": 6986458.744808233,
         "xmax": 2921968.9966401397,
-        "ymax": 7788130.297462949
+        "ymax": 7805863.688025105
       },
       "scale": 4622324.434309,
       "rotation": 0

@@ -397,8 +397,8 @@
       {
         "id": "population-atlas",
         "label": "Population profiles and linked demographic charts",
-        "bundlePath": "./runtime/behaviors/population-atlas-b5475ac6cf219da4.js",
-        "sourceSha256": "b5475ac6cf219da44c46cceefb57278548b8291da6c1ad690e82ebb05baec5ab",
+        "bundlePath": "./runtime/behaviors/population-atlas-e08f322c4e2ae917.js",
+        "sourceSha256": "e08f322c4e2ae9170dffcf185a275296a22f322b76bec193f1d5146a36e49657",
         "modulePaths": [
           "esri/Graphic",
           "esri/core/reactiveUtils",
@@ -410,7 +410,7 @@
           "esri/widgets/Sketch/SketchViewModel"
         ],
         "config": {
-          "layerId": "1a24fc7a4d4-layer-2"
+          "layerId": "1a254b2a681-layer-6"
         },
         "mounts": [
           "atlas-controls",
@@ -423,7 +423,7 @@
         ],
         "ownedLayerIds": [],
         "interactions": [],
-        "installedAt": "2026-12-07T14:33:25.095Z"
+        "installedAt": "2026-12-08T08:13:43.057Z"
       },
       {
         "id": "layer-transparency-controls",
@@ -437,13 +437,13 @@
         "mounts": [],
         "ownedLayerIds": [],
         "interactions": [],
-        "installedAt": "2026-12-07T17:18:23.869Z"
+        "installedAt": "2026-12-08T08:15:11.828Z"
       },
       {
         "id": "population-change",
         "label": "Population change workspace",
-        "bundlePath": "./runtime/behaviors/population-change-8288abf3ccbcb08f.js",
-        "sourceSha256": "8288abf3ccbcb08f79db4fbe6b80e65d9526bfd16bed22b6d16b3e395f7c0ca9",
+        "bundlePath": "./runtime/behaviors/population-change-5c7e04e33922487f.js",
+        "sourceSha256": "5c7e04e33922487ff3dcb542ea5b2318b9ca07a572eb6e882700c954ab1ee944",
         "modulePaths": [
           "esri/core/reactiveUtils",
           "esri/geometry/Polygon",
@@ -452,10 +452,10 @@
           "esri/geometry/operators/projectOperator"
         ],
         "config": {
-          "current": "1a24fc7a4d4-layer-2",
+          "current": "1a254b2a681-layer-6",
           "historical": {
             "2011": {
-              "id": "1a25010a0d4-layer-36",
+              "id": "1a254b2bcca-layer-7",
               "grid": "grid_id",
               "fields": [
                 "gyv_sk",
@@ -464,7 +464,7 @@
               ]
             },
             "2021": {
-              "id": "1a25010a517-layer-37",
+              "id": "1a254b2a670-layer-5",
               "grid": "GRID_ID",
               "fields": [
                 "POP",
@@ -481,7 +481,7 @@
         ],
         "ownedLayerIds": [],
         "interactions": [],
-        "installedAt": "2026-12-08T05:30:55.421Z"
+        "installedAt": "2026-12-08T10:32:10.734Z"
       }
     ]
   },
@@ -494,12 +494,19 @@
       "mapId": "output-8cbe1a70-6c3b-4a85-b318-dc1de11f6392",
       "mapName": "New Conversation",
       "viewMode": "2d",
-      "capturedAt": "2026-12-07T09:12:31.682Z"
+      "capturedAt": "2026-12-08T07:59:13.635Z",
+      "sourceItem": {
+        "itemId": "39c327cd4ec44b5a979381932d4733aa",
+        "portalUrl": "https://hb.maps.arcgis.com"
+      }
     },
     "sourceSelection": {
       "mode": "all"
     },
     "unsupportedLayers": [],
-    "degradedFeatures": []
+    "degradedFeatures": [],
+    "notes": [
+      "Opened from portal item 39c327cd4ec44b5a979381932d4733aa at https://hb.maps.arcgis.com/sharing/rest."
+    ]
   }
 }

@@ -395,50 +395,6 @@
     ],
     "behaviors": [
       {
-        "id": "population-change",
-        "label": "Population change workspace",
-        "bundlePath": "./runtime/behaviors/population-change-9a256d5fcb03132d.js",
-        "sourceSha256": "9a256d5fcb03132da434c91eb6abca8390fffede1621c7bc4e767292e4fc02ae",
-        "modulePaths": [
-          "esri/core/reactiveUtils",
-          "esri/geometry/Polygon",
-          "esri/geometry/operators/areaOperator",
-          "esri/geometry/operators/intersectionOperator",
-          "esri/geometry/operators/projectOperator"
-        ],
-        "config": {
-          "current": "1a24fc7a4d4-layer-2",
-          "historical": {
-            "2011": {
-              "id": "1a25010a0d4-layer-36",
-              "grid": "grid_id",
-              "fields": [
-                "gyv_sk",
-                "vyru_sk",
-                "moteru_sk"
-              ]
-            },
-            "2021": {
-              "id": "1a25010a517-layer-37",
-              "grid": "GRID_ID",
-              "fields": [
-                "POP",
-                "MALE",
-                "FEMALE"
-              ]
-            }
-          }
-        },
-        "mounts": [
-          "change-navigation",
-          "change-summary",
-          "change-charts"
-        ],
-        "ownedLayerIds": [],
-        "interactions": [],
-        "installedAt": "2026-12-07T14:28:21.666Z"
-      },
-      {
         "id": "population-atlas",
         "label": "Population profiles and linked demographic charts",
         "bundlePath": "./runtime/behaviors/population-atlas-b5475ac6cf219da4.js",
@@ -482,6 +438,50 @@
         "ownedLayerIds": [],
         "interactions": [],
         "installedAt": "2026-12-07T17:18:23.869Z"
+      },
+      {
+        "id": "population-change",
+        "label": "Population change workspace",
+        "bundlePath": "./runtime/behaviors/population-change-8288abf3ccbcb08f.js",
+        "sourceSha256": "8288abf3ccbcb08f79db4fbe6b80e65d9526bfd16bed22b6d16b3e395f7c0ca9",
+        "modulePaths": [
+          "esri/core/reactiveUtils",
+          "esri/geometry/Polygon",
+          "esri/geometry/operators/areaOperator",
+          "esri/geometry/operators/intersectionOperator",
+          "esri/geometry/operators/projectOperator"
+        ],
+        "config": {
+          "current": "1a24fc7a4d4-layer-2",
+          "historical": {
+            "2011": {
+              "id": "1a25010a0d4-layer-36",
+              "grid": "grid_id",
+              "fields": [
+                "gyv_sk",
+                "vyru_sk",
+                "moteru_sk"
+              ]
+            },
+            "2021": {
+              "id": "1a25010a517-layer-37",
+              "grid": "GRID_ID",
+              "fields": [
+                "POP",
+                "MALE",
+                "FEMALE"
+              ]
+            }
+          }
+        },
+        "mounts": [
+          "change-navigation",
+          "change-summary",
+          "change-charts"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-08T05:30:55.421Z"
       }
     ]
   },
